@@ -6,14 +6,14 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 16:09:42 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/18 16:48:24 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/18 17:25:53 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdlib.h>
 
-static int	ft_count_words(const char *s1, const char *set, size_t len_s1,
+static size_t	ft_count_words(const char *s1, const char *set, size_t len_s1,
 	size_t len_set)
 {
 	size_t	count;
@@ -30,7 +30,7 @@ static int	ft_count_words(const char *s1, const char *set, size_t len_s1,
 	return (count);
 }
 
-static int	ft_is_set(const char *s1, const char *set)
+static size_t	ft_is_set(const char *s1, const char *set)
 {
 	size_t	i;
 
