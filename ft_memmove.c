@@ -6,11 +6,11 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 17:10:14 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/16 17:10:14 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/18 15:02:08 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libfh.h"
+#include "libft.h"
 
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
