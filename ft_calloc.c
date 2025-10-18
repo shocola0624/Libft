@@ -6,7 +6,7 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 10:39:24 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/18 10:51:26 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/18 15:09:24 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,8 +15,14 @@
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
+	size_t	i;
 	void	*res;
+	char	*s;
 
 	res = malloc(nmemb * size);
+	i = 0;
+	s = (char *)res;
+	while (i < nmemb * size)
+		s[i++] = 0;
 	return (res);
 }
