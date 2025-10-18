@@ -6,7 +6,7 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 18:05:13 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/18 18:43:48 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/18 18:45:59 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,6 +44,8 @@ char	*ft_itoa(int n)
 	if (n < 0)
 		digit++;
 	res = (char *)malloc((digit + 1) * sizeof(char));
+	if (!res)
+		return (NULL);
 	res[digit] = '\0';
 	if (n < 0)
 		*res = '-';
