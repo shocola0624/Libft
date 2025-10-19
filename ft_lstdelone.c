@@ -6,13 +6,15 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 11:13:11 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/19 11:16:19 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/19 11:21:53 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <stdlib.h>
 
 void	ft_lstdelone(t_list *lst, void (*del)(void *))
 {
 	(*del)(lst->content);
+	free (lst);
 }
