@@ -6,14 +6,14 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/19 11:19:10 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/19 11:29:51 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/19 13:59:47 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdlib.h>
 
-void	ft_lstclear(t_list **lst, (*del)(void *))
+void	ft_lstclear(t_list **lst, void (*del)(void *))
 {
 	t_list	*cur;
 	t_list	*to_del;
