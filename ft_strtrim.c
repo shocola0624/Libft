@@ -6,7 +6,7 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 16:09:42 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/21 16:31:12 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/21 16:57:31 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,6 +35,8 @@ static size_t	ft_trimmed_len(const char *s1, const char *set)
 	begin_len = 0;
 	end_len = 0;
 	len = 0;
+	if (!s1)
+		return (0);
 	while (s1[len])
 		len++;
 	while (s1[begin_len] && ft_is_set(s1[begin_len], set))
