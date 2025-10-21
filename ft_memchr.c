@@ -18,6 +18,8 @@ void	*ft_memchr(const void *s, int c, size_t n)
 	unsigned char	*p;
 	unsigned char	uc;
 
+	if (!s || n == 0)
+		return (NULL);
 	i = 0;
 	p = (unsigned char *)s;
 	uc = (unsigned char)c;
