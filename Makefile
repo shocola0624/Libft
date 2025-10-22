@@ -18,7 +18,7 @@ all : $(NAME)
 $(NAME) : $(OBJS)
 	$(AR) $(NAME) $(OBJS)
 %.o : %.c
-	$(CC) $(CFLAGS) -c $< -o $@
+	$(CC) $(CFLAGS) -I ./ -c $< -o $@
 clean :
 	rm -f $(OBJS)
 fclean :

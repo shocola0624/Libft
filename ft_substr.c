@@ -6,7 +6,7 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 15:31:22 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/21 09:45:49 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/22 09:14:17 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ static char	*ft_malloc_sub(size_t s_start, size_t len, size_t s_len)
 	else
 		sub = (char *)malloc((s_len - s_start + 1) * sizeof(char));
 	return (sub);
-} 
+}
 
 char	*ft_substr(const char *s, unsigned int start, size_t len)
 {
