@@ -16,6 +16,8 @@ void	ft_bzero(void *s, unsigned int n)
 {
 	unsigned char	*p;
 
+	if (!s || n == 0)
+		return ;
 	p = (unsigned char *)s;
 	while (n--)
 		*p++ = '\0';

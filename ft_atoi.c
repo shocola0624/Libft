@@ -14,9 +14,9 @@
 
 int	ft_atoi(const char *str)
 {
-	int	i;
-	int	neg;
-	int	res;
+	int			i;
+	int			neg;
+	long long	res;
 
 	i = 0;
 	neg = 0;
@@ -33,5 +33,5 @@ int	ft_atoi(const char *str)
 		res = (res * 10) + str[i++] - '0';
 	if (neg)
 		res *= -1;
-	return (res);
+	return ((int)res);
 }

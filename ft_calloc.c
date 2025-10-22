@@ -6,7 +6,7 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 10:39:24 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/21 10:16:43 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/22 11:32:18 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 	void	*res;
 	char	*s;
 
-	if (!size && nmemb > SIZE_MAX / size)
+	if (size && nmemb > SIZE_MAX / size)
 		return (NULL);
 	res = malloc(nmemb * size);
 	if (!res)

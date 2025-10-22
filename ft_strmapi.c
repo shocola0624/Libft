@@ -6,7 +6,7 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 18:45:17 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/18 18:57:00 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/22 14:28:51 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,6 +21,8 @@ char	*ft_strmapi(const char *s, char (*f)(unsigned int, char))
 
 	i = 0;
 	len = 0;
+	if (!s || !f)
+		return (NULL);
 	while (s[len])
 		len++;
 	res = (char *)malloc((len + 1) * sizeof(char));
