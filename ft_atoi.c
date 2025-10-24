@@ -21,8 +21,6 @@ int	ft_atoi(const char *str)
 	i = 0;
 	neg = 0;
 	res = 0;
-	if (!str || !*str)
-		return (0);
 	while ((9 <= str[i] && str[i] <= 13) || str[i] == ' ')
 		i++;
 	if (str[i] == '-')
@@ -30,7 +28,14 @@ int	ft_atoi(const char *str)
 	if (str[i] == '+' || str[i] == '-')
 		i++;
 	while ('0' <= str[i] && str[i] <= '9')
+	{
+		if (!neg && res > (LLONG_MAX - (str[i] - '0')) / 10)
+			return ((int)LLONG_MAX);
+		if (neg && (LLONG_MIN / 10 + res > 0 || (LLONG_MIN / 10 + res == 0
+			&& LLONG_MIN % 10 + str[i] - '0' > 0)))
+			return ((int)LLONG_MIN);
 		res = (res * 10) + str[i++] - '0';
+	}
 	if (neg)
 		res *= -1;
 	return ((int)res);

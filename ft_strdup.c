@@ -6,7 +6,7 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 10:53:50 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/22 12:56:14 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/23 12:19:22 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,8 +21,6 @@ char	*ft_strdup(const char *s)
 
 	i = 0;
 	len = 0;
-	if (!s)
-		return (NULL);
 	while (s[len])
 		len++;
 	dup = (char *)malloc((len + 1) * sizeof(char));
