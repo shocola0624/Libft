@@ -13,22 +13,32 @@ ft_lstadd_back.c ft_lstsize.c ft_lstadd_front.c ft_lstclear.c ft_lstnew.c \
 ft_lstdelone.c ft_lstiter.c ft_lstlast.c ft_lstmap.c
 OBJS = $(SRCS:.c=.o)
 B_OBJS = $(B_SRCS:.c=.o)
+ifdef WITH_BONUS
+OBJS += $(B_OBJS)
+endif
 
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 AR = ar rcs
+RM = rm -f
 
 all : $(NAME)
+
 $(NAME) : $(OBJS)
-	$(AR) $(NAME) $^
-bonus : $(OBJS) $(B_OBJS)
-	$(AR) $(NAME) $^
+	$(AR) $@ $^
+
+bonus : $(B_OBJS)
+	$(MAKE) WITH_BONUS=1 $(NAME)
+
 %.o : %.c
 	$(CC) $(CFLAGS) -I ./ -c $< -o $@
+
 clean :
-	rm -f $(OBJS) $(B_OBJS)
+	$(RM) $(OBJS) $(B_OBJS)
+
 fclean : clean
-	rm -f $(NAME)
+	$(RM) $(NAME)
+
 re : fclean all
 
 .PHONY : all clean fclean re bonus
