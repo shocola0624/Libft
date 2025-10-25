@@ -6,12 +6,11 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 15:31:22 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/25 16:55:20 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/25 20:33:52 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 char	*ft_substr(const char *s, unsigned int start, size_t len)
 {

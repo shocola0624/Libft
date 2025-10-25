@@ -6,12 +6,11 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 16:09:42 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/22 09:13:49 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/25 20:40:01 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 static size_t	ft_is_set(const char s1, const char *set)
 {
@@ -34,11 +33,9 @@ static size_t	ft_trimmed_len(const char *s1, const char *set)
 
 	begin_len = 0;
 	end_len = 0;
-	len = 0;
 	if (!s1)
 		return (0);
-	while (s1[len])
-		len++;
+	len = ft_strlen(s1);
 	while (s1[begin_len] && ft_is_set(s1[begin_len], set))
 		begin_len++;
 	if (len == begin_len)

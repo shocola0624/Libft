@@ -6,12 +6,11 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 19:13:11 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/18 19:15:03 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/25 20:33:02 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <unistd.h>
 
 void	ft_putchar_fd(char c, int fd)
 {

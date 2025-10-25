@@ -29,10 +29,10 @@ char	*ft_strnstr(const char *haystack, const char *needle, size_t n)
 				break ;
 			j++;
 		}
-		if (i + j >= n)
-			return (NULL);
 		if (needle[j] == '\0')
 			return ((char *)&haystack[i]);
+		if (i + j >= n)
+			return (NULL);
 		i++;
 	}
 	return (NULL);

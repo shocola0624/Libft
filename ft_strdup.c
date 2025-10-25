@@ -6,12 +6,11 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 10:53:50 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/23 12:19:22 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/25 20:33:26 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 char	*ft_strdup(const char *s)
 {

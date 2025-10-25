@@ -6,12 +6,11 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 19:26:10 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/19 15:37:08 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/25 20:33:09 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <unistd.h>
 
 static int	ft_abs(int n)
 {

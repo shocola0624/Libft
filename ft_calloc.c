@@ -6,13 +6,11 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 10:39:24 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/22 11:32:18 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/25 20:32:05 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
-#include <stdint.h>
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {

@@ -6,12 +6,11 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 16:56:26 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/21 17:33:42 by skotera          ###   ########.fr       */
+/*   Updated: 2025/10/25 20:33:18 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 static size_t	ft_count_words(const char *s, char c)
 {
