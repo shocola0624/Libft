@@ -18,15 +18,13 @@ size_t	ft_strlcat(char *restrict dest, const char *restrict src, size_t n)
 	size_t	src_len;
 	size_t	dest_len;
 
-	i = 0;
-	src_len = 0;
-	while (src[src_len])
-		src_len++;
-	while (dest[i] && i < n)
-		i++;
-	if (i >= n)
+	dest_len = 0;
+	src_len = ft_strlen(src);
+	while (dest_len < n && dest[dest_len])
+		dest_len++;
+	if (dest_len >= n)
 		return (src_len + n);
-	dest_len = i;
+	i = dest_len;
 	while (i < n - 1 && src[i - dest_len])
 	{
 		dest[i] = src[i - dest_len];
