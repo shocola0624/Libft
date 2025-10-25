@@ -11,6 +11,7 @@
 /* ************************************************************************** */
 
 #include "libft.h"
+#include <limits.h>
 
 int	ft_atoi(const char *str)
 {
@@ -32,7 +33,7 @@ int	ft_atoi(const char *str)
 		if (!neg && res > (LLONG_MAX - (str[i] - '0')) / 10)
 			return ((int)LLONG_MAX);
 		if (neg && (LLONG_MIN / 10 + res > 0 || (LLONG_MIN / 10 + res == 0
-			&& LLONG_MIN % 10 + str[i] - '0' > 0)))
+					&& LLONG_MIN % 10 + str[i] - '0' > 0)))
 			return ((int)LLONG_MIN);
 		res = (res * 10) + str[i++] - '0';
 	}
