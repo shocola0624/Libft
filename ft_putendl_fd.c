@@ -6,7 +6,7 @@
 /*   By: skotera <skotera@student.42tokyo.jp>       +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/18 19:22:18 by skotera           #+#    #+#             */
-/*   Updated: 2025/10/25 20:33:06 by skotera          ###   ########.fr       */
+/*   Updated: 2025/11/06 11:48:48 by skotera          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,10 +14,6 @@
 
 void	ft_putendl_fd(char *s, int fd)
 {
-	int	i;
-
-	i = 0;
-	while (s[i])
-		write (fd, &(s[i++]), 1);
+	ft_putstr_fd(s, fd);
 	write (fd, "\n", 1);
 }
